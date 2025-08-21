@@ -3,8 +3,8 @@ title: Flowers Image Classification
 emoji: 😻
 colorFrom: green
 colorTo: blue
-sdk: gradio
-sdk_version: 5.43.1
+sdk: streamlit
+sdk_version: 1.46.1
 app_file: app.py
 pinned: false
 ---
